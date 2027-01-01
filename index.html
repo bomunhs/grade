@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>내신 성적 조회 시스템[보문고]</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agc3RvcC1jb2xvcj0iIzEwYjk4MSIvPjxzdG9wIG9mZnNldD0iMSIgc3RvcC1jb2xvcj0iIzA0Nzg1NyIvPjwvbGluZWFyR3JhZGllbnQ+PC9kZWZzPjxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjE0IiBmaWxsPSJ1cmwoI2cpIi8+PHBhdGggZD0iTTE3IDEwaDIzbDggOHYzMWE1IDUgMCAwIDEtNSA1SDE3YTUgNSAwIDAgMS01LTVWMTVhNSA1IDAgMCAxIDUtNXoiIGZpbGw9IiNmZmYiLz48cGF0aCBkPSJNNDAgMTB2OWg4IiBmaWxsPSIjZDFmYWU1IiBzdHJva2U9IiMwNDc4NTciIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik0xOSAyNWgyME0xOSAzMWgyMCIgc3Ryb2tlPSIjMDQ3ODU3IiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTE5IDM3aDIxdjEySDE5ek0yNiAzN3YxMk0zMyAzN3YxMk0xOSA0M2gyMSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDQ3ODU3IiBzdHJva2Utd2lkdGg9IjEuOCIvPjxjaXJjbGUgY3g9IjQ3IiBjeT0iNDciIHI9IjExIiBmaWxsPSIjMDY1ZjQ2Ii8+PHBhdGggZD0ibTQ3IDM5IDIuMiA0LjUgNSAuNy0zLjYgMy41LjggNS00LjQtMi40LTQuNCAyLjQuOC01LTMuNi0zLjUgNS0uN3oiIGZpbGw9IiNmZmYiLz48L3N2Zz4=">
+    <link rel="stylesheet" href="style.css?v=1">
+    <meta name="robots" content="noindex">
+    <script src="https://bomunhs.github.io/account/login.js?v=3"></script>
+    <script>window.GRADE_SERVER = 'https://script.google.com/macros/s/AKfycbySBKeFwdwkILCBIViNx4JzzXDRkVmxBQuhJwQAd6UqxOpR5BrOTUFtZTwZK0aCvIKW/exec';</script>
+    <script defer src="lib.js"></script>
+    <script defer src="app.js?v=1"></script>
+</head>
+<body>
+<div id="root">
+    <div style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:100vh;gap:16px">
+        <div style="width:240px;height:3px;background:#e5e7eb;border-radius:4px;overflow:hidden">
+            <div style="height:100%;background:linear-gradient(90deg,#059669,#34d399,#059669);background-size:200% 100%;border-radius:4px;animation:shimmer 1.8s ease-in-out infinite"></div>
+        </div>
+        <div style="display:flex;align-items:center;gap:6px">
+            <span style="font-size:12px;color:#6b7280">데이터 불러오는 중</span>
+            <div style="width:4px;height:4px;background:#059669;border-radius:50%;animation:pulse 1.4s ease-in-out infinite"></div>
+            <div style="width:4px;height:4px;background:#059669;border-radius:50%;animation:pulse 1.4s ease-in-out infinite;animation-delay:0.2s"></div>
+            <div style="width:4px;height:4px;background:#059669;border-radius:50%;animation:pulse 1.4s ease-in-out infinite;animation-delay:0.4s"></div>
+        </div>
+    </div>
+    <style>
+        @keyframes shimmer{0%{width:10%;margin-left:0%}50%{width:60%;margin-left:20%}100%{width:10%;margin-left:90%}}
+        @keyframes pulse{0%,80%,100%{opacity:0.2;transform:scale(0.8)}40%{opacity:1;transform:scale(1.2)}}
+    </style>
+</div>
+
+</body>
+</html>
